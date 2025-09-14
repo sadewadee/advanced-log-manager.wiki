@@ -103,20 +103,6 @@ Berikut adalah overview singkat dari fungsionalitas inti yang ditawarkan Advance
 *   **Bottleneck Identification:** Pahami area mana yang mempengaruhi site speed
 *   **UX Improvement:** Ensure website yang fast dan responsive
 
-## 🆚 Perbandingan Fitur
-
-| Fitur | Free Version | Pro Version |
-|-------|-------------|-------------|
-| Debug Log Viewer | ✅ | ✅ |
-| Query Monitor | ✅ | ✅ |
-| SMTP Logs | ✅ | ✅ |
-| .htaccess Editor | ✅ | ✅ |
-| PHP Config Presets | ✅ | ✅ |
-| Performance Bar | ✅ | ✅ |
-| Advanced Filtering | ✅ | ✅ |
-| Export Logs | ✅ | ✅ |
-| Priority Support | ❌ | ✅ |
-| Custom Presets | ❌ | ✅ |
 
 ## ❓ FAQ untuk Pemula
 
